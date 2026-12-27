@@ -2,7 +2,7 @@
 
 Laminar flow in a square box with a sliding lid, simulated in OpenFOAM at Reynolds number 100. On a 20 × 20 mesh, the centre line velocities stay within 1.4% of the lid speed of the published values from Ghia, Ghia and Shin (1982).
 
-**[Read the write-up on my portfolio](https://1prathamp.github.io/engineering-portfolio/projects/lid-driven-cavity/)**
+**[Read the write-up on my portfolio](https://1prathamp.github.io/engineering-portfolio/projects/lid-driven-cavity.html)**
 
 ![OpenFOAM velocity profiles plotted against the Ghia et al. points](images/centreline-comparison.png)
 
