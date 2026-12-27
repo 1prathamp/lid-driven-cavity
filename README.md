@@ -26,7 +26,11 @@ The case starts from the `incompressibleFluid/cavity` tutorial in OpenFOAM 14. T
 
 ## Results
 
-OpenFOAM calculated the velocities. Both plots on this page were then drawn from its output in Python by [compare.py](compare.py), using Matplotlib.
+OpenFOAM calculated the velocities. Three short Python scripts then read its output:
+
+- [compare.py](compare.py) works out the differences from Ghia et al.
+- [plot_profiles.py](plot_profiles.py) draws the two velocity profiles.
+- [plot_flow.py](plot_flow.py) draws the speed and flow direction.
 
 ![Speed in the box with streamlines](images/flow.png)
 
